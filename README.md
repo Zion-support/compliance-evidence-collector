@@ -1,5 +1,13 @@
 # Compliance Evidence Collector — Zion Tech Group
 
+## Published time calculator
+
+Time locating and dating one document for a control. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/compliance-evidence-collector/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/compliance-evidence-collector.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/compliance-evidence-collector.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/compliance-evidence-collector.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/compliance-evidence-collector.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-compliance-evidence-collector)
+
+## Project concept
+
 AI compliance evidence collection — SOC 2 / ISO evidence gathered continuously — part of the **Zion App Network**.
 
 - 🌐 Live app: https://ziontechgroup.com/compliance-evidence-collector/
@@ -8,11 +16,11 @@ AI compliance evidence collection — SOC 2 / ISO evidence gathered continuously
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://ziontechgroup.com/zion-app-network/ · [GitHub](https://github.com/Zion-support/zion-app-network)
 
-## What it does
+### Intended use
 
 Compliance Evidence Collector continuously pulls evidence from your cloud, HR, and dev tools — mapped to SOC 2, ISO 27001, and HIPAA controls — so audit prep takes days, not months.
 
-## Key features
+### Proposed features
 
 - **Continuous collection** — evidence pulled automatically from AWS, GitHub, Okta, and HRIS.
 - **Control mapping** — one evidence item mapped across multiple frameworks.
